@@ -118,15 +118,19 @@ const RegisterScreen = ({ location, history }) => {
                     <Form.Label>Select preferred langauge: </Form.Label>
                     {selLang.map((l) => {
                         return (
-                            <Form.Check
-                                id={l.lang}
-                                key={`${l.lang}-radio`}
-                                type="radio"
-                                label={l.label}
-                                value={l.lang}
-                                checked={l.lang === language}
-                                onChange={(e) => setLanguage(e.target.value)}
-                            />
+                            <Col md={4}>
+                                <Form.Check
+                                    id={l.lang}
+                                    key={`${l.lang}-radio`}
+                                    type="radio"
+                                    label={l.label}
+                                    value={l.lang}
+                                    checked={l.lang === language}
+                                    onChange={(e) =>
+                                        setLanguage(e.target.value)
+                                    }
+                                />
+                            </Col>
                         );
                     })}
                 </Form.Group>
