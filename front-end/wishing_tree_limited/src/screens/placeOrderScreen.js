@@ -50,6 +50,8 @@ const PlaceOrderScreen = ({ history }) => {
         shippingCost: cart.shippingCost,
         tax: cart.tax,
         totalPrice: cart.totalPrice,
+        itemsPrice: cart.itemsPrice,
+        currency: 'hkd'
       }),
     )
   }
