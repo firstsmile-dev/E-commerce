@@ -21,11 +21,11 @@ const HomeScreen = () => {
       <h1>Latest Products</h1>
       {products ? (
         <Row>
-          {console.log(products)}
           {products.map((product, i) => {
             return (
               <Col key={i} sm={12} md={6} lg={4} xl={3}>
                 <Product
+                  menu=""
                   product={product}
                   lang={language}
                   currency={currency}
