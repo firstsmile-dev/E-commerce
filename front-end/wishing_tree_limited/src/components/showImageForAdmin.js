@@ -1,5 +1,6 @@
 import React from 'react'
-import { Row, Col, Button, Image } from 'react-bootstrap'
+import { Row, Col, Button } from 'react-bootstrap'
+import { Image } from 'cloudinary-react'
 
 const ShowImageForAdmin = ({ source, handleRemoveImage }) => {
   return (
@@ -20,7 +21,15 @@ const ShowImageForAdmin = ({ source, handleRemoveImage }) => {
                 md={11}
                 key={source.toString()}
               >
-                <Image className="img-lg" src={source} alt="" fluid />
+                <Image
+                  className="img-lg"
+                  cloudName="diqw1axjb"
+                  publicId={source}
+                  width="400"
+                  height="400"
+                  style={{ objectFit: 'cover' }}
+                  fluid
+                />
               </Col>
               <Col
                 md={1}
