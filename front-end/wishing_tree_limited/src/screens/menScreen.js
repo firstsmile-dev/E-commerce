@@ -43,6 +43,7 @@ const MenScreen = ({ history, match }) => {
       />
       {products ? (
         <>
+          {console.log(products)}
           <Row className="py-4">
             {products.map((product, i) => {
               return (
@@ -71,7 +72,9 @@ const MenScreen = ({ history, match }) => {
           />
         </>
       ) : loading ? (
-        <Loader />
+        <div className="mt-4">
+          <Loader />
+        </div>
       ) : error ? (
         <Message variant="danger">{error}</Message>
       ) : null}
